@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- eight-pointed star (two squares) around an open book -->
+    <path android:strokeColor="#E3B959" android:strokeWidth="2.6" android:pathData="M36,36h36v36h-36z" />
+    <path android:strokeColor="#E3B959" android:strokeWidth="2.6" android:pathData="M54,28.5L79.5,54L54,79.5L28.5,54z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M53,48.5c-3.2,-2.6 -7.4,-3.4 -11.5,-3v16c4.1,-0.4 8.3,0.4 11.5,3z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M55,48.5c3.2,-2.6 7.4,-3.4 11.5,-3v16c-4.1,-0.4 -8.3,0.4 -11.5,3z" />
+</vector>

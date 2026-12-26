@@ -1,0 +1,150 @@
+{
+ "match_abudawud": {
+  ">=0.9": 5270,
+  ">=0.6": 2,
+  "<0.6": 4
+ },
+ "albani_local_vs_online_abudawud": "4967/5111",
+ "match_muslim": {
+  "<0.6": 168,
+  ">=0.9": 6641,
+  ">=0.6": 580
+ },
+ "match_tirmidhi": {
+  ">=0.6": 1286,
+  ">=0.9": 2592,
+  "<0.6": 86
+ },
+ "albani_local_vs_online_tirmidhi": "3571/3631",
+ "match_nasai_kubra": {
+  ">=0.6": 2767,
+  ">=0.9": 3261,
+  "<0.6": 5658
+ },
+ "match_ibnmajah": {
+  ">=0.6": 172,
+  ">=0.9": 4139,
+  "<0.6": 24
+ },
+ "ibnmajah_text_inside_neighbour": [
+  44,
+  338,
+  451,
+  835,
+  849,
+  2542
+ ],
+ "ibnmajah_from_online": [
+  155,
+  3533
+ ],
+ "bukhari_glyph": 13561,
+ "bukhari_glyph_unpaired": 340,
+ "match_bukhari": {
+  ">=0.9": 7037,
+  ">=0.6": 413,
+  "<0.6": 284
+ },
+ "bukhari_merged_numbers": [
+  1642,
+  1932,
+  1992,
+  3028,
+  3253,
+  3487,
+  4247,
+  5144,
+  7341
+ ],
+ "bukhari_from_online": [
+  3589,
+  5186
+ ],
+ "match_malik": {
+  ">=0.9": 1626,
+  ">=0.6": 101,
+  "<0.6": 94
+ },
+ "nasai_empty_online": 86,
+ "ahmad_empty_in_source": 8,
+ "ahmad_added_headings": [
+  [
+   1794,
+   "العباس بن عبد المطلب",
+   "الفضل بن عباس",
+   32
+  ],
+  [
+   17019,
+   "أبو ثعلبة الخشني",
+   "واثلة بن الأسقع",
+   9
+  ],
+  [
+   20721,
+   "أسامة بن زيد",
+   "أسامة بن عمير الهذلي",
+   14
+  ],
+  [
+   21327,
+   "أبي بن كعب",
+   "أبو ذر الغفاري",
+   233
+  ],
+  [
+   21617,
+   "أبو ذر الغفاري",
+   "زيد بن ثابت",
+   79
+  ],
+  [
+   23759,
+   "عمرو بن الحمق",
+   "سلمان الفارسي",
+   24
+  ]
+ ],
+ "ahmad_narrator_vs_heading": {
+  "false": 653,
+  "true": 16383
+ },
+ "narrators": {
+  "abudawud/known": 3955,
+  "abudawud/raw": 730,
+  "abudawud/rel": 143,
+  "abudawud/None": 448,
+  "ahmad/known": 25413,
+  "ahmad/raw": 1364,
+  "ahmad/rel": 229,
+  "ahmad/None": 797,
+  "bukhari/known": 6505,
+  "bukhari/raw": 688,
+  "bukhari/rel": 63,
+  "bukhari/None": 480,
+  "ibnmajah/known": 3786,
+  "ibnmajah/raw": 281,
+  "ibnmajah/rel": 103,
+  "ibnmajah/None": 167,
+  "malik/known": 852,
+  "malik/raw": 727,
+  "malik/rel": 84,
+  "malik/None": 158,
+  "muslim/known": 5658,
+  "muslim/raw": 1312,
+  "muslim/rel": 56,
+  "muslim/None": 363,
+  "nasai/known": 4654,
+  "nasai/raw": 604,
+  "nasai/rel": 110,
+  "nasai/None": 311,
+  "nasai_kubra/known": 9355,
+  "nasai_kubra/raw": 1521,
+  "nasai_kubra/rel": 229,
+  "nasai_kubra/None": 581,
+  "tirmidhi/known": 3372,
+  "tirmidhi/raw": 367,
+  "tirmidhi/rel": 91,
+  "tirmidhi/None": 134
+ }
+}

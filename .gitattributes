@@ -1,0 +1,4 @@
+*.txt -text
+*.gz binary
+*.jpg binary
+*.png binary
