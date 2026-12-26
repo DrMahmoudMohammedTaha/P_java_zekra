@@ -2,3 +2,7 @@
 *.gz binary
 *.jpg binary
 *.png binary
+*.bat text eol=crlf
+gradlew text eol=lf
+*.jar binary
+*.ico binary
