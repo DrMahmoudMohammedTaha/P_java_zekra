@@ -1,8 +1,9 @@
-*.txt -text
-*.gz binary
-*.jpg binary
-*.png binary
 *.bat text eol=crlf
-gradlew text eol=lf
-*.jar binary
+*.gz binary
 *.ico binary
+*.jar binary
+*.jpg binary
+*.msi binary
+*.png binary
+*.txt -text
+gradlew text eol=lf
